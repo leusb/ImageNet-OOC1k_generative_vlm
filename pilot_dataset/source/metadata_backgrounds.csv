@@ -1,0 +1,6 @@
+image_id,class_index,class_hash,class_label,object_category,background_category,background_subcategory
+ILSVRC2012_val_00003709,779,n04146614,school_bus,vehicles,human_related,road
+ILSVRC2012_val_00021200,942,n07717556,butternut_squash,food,human_related,table
+ILSVRC2012_val_00003383,362,n02447366,badger,animals,nature,ground
+ILSVRC2012_val_00000384,621,n03649909,lawn_mower,tools_and_hardware,human_related,yard
+ILSVRC2012_val_00012223,85,n01806567,quail,animals,nature,field

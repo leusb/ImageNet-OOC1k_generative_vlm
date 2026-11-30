@@ -1,0 +1,8 @@
+# pilot_dataset/
+ImageNetS919
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.tar
+ImageNet-OOC1k

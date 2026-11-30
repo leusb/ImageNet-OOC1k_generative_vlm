@@ -1,0 +1,16 @@
+{
+  "source_dir": "pilot_dataset/source",
+  "similarity_matrix_path": "pilot_dataset/source/semantic_axes_paper/consensus.npy",
+  "class_index_path": "helper_files/imagenet_class_index.json",
+  "output_dir": "pilot_dataset/generated/composites",
+  "bg_per_subcategory": 5,
+  "objects_per_class": 1,
+  "scale_min": 0.5,
+  "scale_max": 0.6,
+  "margin": 0.05,
+  "min_object_dim": 100,
+  "jpeg_quality": 95,
+  "seed": 42,
+  "save_masks": false,
+  "save_silhouettes": false
+}
