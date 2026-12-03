@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 *.tar
 ImageNet-OOC1k
+create_subset.py
