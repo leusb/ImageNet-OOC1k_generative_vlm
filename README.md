@@ -11,7 +11,7 @@ python -m pip install jupyterlab torch transformers pillow pandas h5py
 jupyter lab 1_llava_pilot.ipynb
 ```
 
-The notebook reads composites from `pilot_dataset/generated/composites/` and loads the LLaVA-1.5-7B model from Hugging Face. Its model setup currently targets Apple Silicon (`mps`); adjust the device and model precision for your hardware. Model weights require a substantial amount of memory.
+The notebook reads composites from `pilot_dataset/generated/composites/` and loads the LLaVA-1.5-7B model from Hugging Face. It selects CUDA, Apple Silicon (`mps`), or CPU automatically, using FP32 on CPU and FP16 on accelerators. Model weights require a substantial amount of memory.
 
 ## Data and helper
 
