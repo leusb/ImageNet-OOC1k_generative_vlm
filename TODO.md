@@ -7,12 +7,13 @@
 - [x] Set up separate repository.
 
 ## Experiment 1 — Semantic Distance
-- [ ] Validate teacher forcing for object and background labels.
+- [x] Validate teacher forcing for object and background labels.
 - [ ] Issue: How do we account for robust prompts/ given class labels?
-- [ ] Extract token logits and log-probabilities.
-- [ ] Calculate class scores by summing token log-probabilities
-- [ ] Evaluate across semantic distance ranks.
+- [x] Extract token logits and log-probabilities.
+- [x] Calculate class scores by summing token log-probabilities
+- [x] Evaluate across semantic distance ranks.
 - [ ] Visualize recognition confidence against semantic distance.
+- [ ] Extend dataset
 
 ## Experiment 2 — Found-but-Lost
 
