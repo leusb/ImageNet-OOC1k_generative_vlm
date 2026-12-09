@@ -4,10 +4,10 @@ A research pilot for evaluating generative vision-language models on ImageNet-OO
 
 ## Run the notebook
 
-Use Python 3.11 with Jupyter and the notebook dependencies (`torch`, `transformers`, `Pillow`, `pandas`, and `h5py`):
+Use Python 3.11 (tested with 3.11.18; also recorded in `.python-version`) and install the project dependencies:
 
 ```bash
-python -m pip install jupyterlab torch transformers pillow pandas h5py
+python -m pip install -r requirements.txt
 jupyter lab 1_llava_pilot.ipynb
 ```
 
