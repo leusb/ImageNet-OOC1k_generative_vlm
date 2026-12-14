@@ -17,18 +17,23 @@
 
 ## Experiment 2 — Found-but-Lost
 
-### 2.1 Patch-wise Representation Analysis
-- [ ] Extract the vocabulary logits for all 576 visual tokens.
-- [ ] Extract and sum class-token log-probabilities for each patch.
-- [ ] Generate spatial heatmaps (24 × 24 patches).
-- [ ] Compare patch-level evidence with the overall prediction.
+### 2.1 Visual Logit Analysis
+- [x] Extract vocabulary logits for all 576 visual tokens.
+- [x] Extract and visualize individual class-token probabilities.
+- [ ] Resolve multi-token class scoring.
+- [ ] Quantify object and background evidence using segmentation masks.
+- [ ] Compare local evidence with global recognition.
 
-### 2.2 Object-region Teacher Forcing
-- [ ] Map the object segmentation mask to the visual-token grid.
-- [ ] Compute class scores using all visual tokens.
-- [ ] Compute class scores using only object-region tokens.
-- [ ] Investigate whether suppressing background tokens
-      recovers object recognition.
+### 2.2 Visual Hidden-State Analysis
+- [x] Extract visual hidden states across all transformer layers.
+- [ ] Analyze representation evolution across layers.
+- [ ] Analyze representational similarity between visual patches.
+- [ ] Investigate object-background separability using segmentation masks.
+
+### 2.3 Object-Region Teacher Forcing
+- [ ] Suppress background visual tokens using segmentation masks.
+- [ ] Compare global class scores before and after intervention.
+- [ ] Investigate whether object recognition can be recovered.
 
 ## Evaluation
 - [ ] Generate a larger, distance-stratified dataset.
