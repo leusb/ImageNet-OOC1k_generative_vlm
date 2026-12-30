@@ -43,3 +43,8 @@
 - [ ] Evaluate additional generative VLMs.
 - [ ] Compare results with the original paper.
 - [ ] Document the reproducible experimental pipeline.
+
+
+## Ideas
+
+- [ ] Investigage Cls token of the VIT ?
