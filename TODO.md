@@ -23,9 +23,14 @@
 ### 2.1 Visual Logit Analysis
 - [x] Extract vocabulary logits for all 576 visual tokens.
 - [x] Extract and visualize individual class-token probabilities.
-- [ ] Resolve multi-token class scoring.
-- [ ] Quantify object and background evidence using segmentation masks.
+- [x] Implement summed and length-normalized multi-token class evidence scores.
+- [x] Generate and visualize class-level evidence maps.
+- [x] Quantify object and background evidence using segmentation masks.
+- [x] Evaluate all 25 pilot composites.
+- [x] Summarize and visualize regional evidence results.
+- [ ] Validate the multi-token aggregation methodology.
 - [ ] Compare local evidence with global recognition.
+- [ ] Extend evaluation to the full dataset.
 
 ### 2.2 Visual Hidden-State Analysis
 - [x] Extract visual hidden states across all transformer layers.
